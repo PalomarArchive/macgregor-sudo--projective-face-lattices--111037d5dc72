@@ -1,0 +1,33 @@
+name = "projective_faces"
+version = "1.0.0"
+description = "Lean formalization of theorems identifying the compact convex sets whose faces or supporting hyperplanes behave like those of the trace-one positive Hermitian matrices over the real numbers, complex numbers, quaternions and octonions."
+defaultTargets = ["ProjectiveFaces"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+# Used in proofs only (not by the statements): albert-sequential-measurements v3.0.1.
+[[require]]
+name = "albert_sequential_measurements"
+scope = "macgregor-sudo"
+git = "https://github.com/macgregor-sudo/albert-sequential-measurements.git"
+rev = "4bdf2176b66678627869e7e2af8654bfb4d18685"
+
+[[lean_lib]]
+name = "ProjectiveFaces"
+srcDir = "src"
+globs = ["ProjectiveFaces.*"]
+
+# The statement file (Challenge, definitions and theorems without proofs) and the file that
+# proves the same statements from the library `ProjectiveFaces` (Solution).
+[[lean_lib]]
+name = "ProjectiveFacesTargets"
+srcDir = "src"
+roots = [
+  "ProjectiveFacesTargets.Challenge",
+  "ProjectiveFacesTargets.Solution",
+]
+globs = ["ProjectiveFacesTargets.+"]

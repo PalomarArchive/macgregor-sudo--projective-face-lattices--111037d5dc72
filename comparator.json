@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ProjectiveFacesTargets.Challenge",
+  "solution_module": "ProjectiveFacesTargets.Solution",
+  "theorem_names": [
+    "ProjectiveFacesTargets.projectiveFaces",
+    "ProjectiveFacesTargets.modularIffFreeJoin",
+    "ProjectiveFacesTargets.closedProjective",
+    "ProjectiveFacesTargets.nearbySupports",
+    "ProjectiveFacesTargets.pencilAtPoint",
+    "ProjectiveFacesTargets.secondForm",
+    "ProjectiveFacesTargets.pencilEverywhere"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

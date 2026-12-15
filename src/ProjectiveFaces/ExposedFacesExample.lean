@@ -1,0 +1,6 @@
+module
+
+public import ProjectiveFaces.ExposedFacesExample.Body
+public import ProjectiveFaces.ExposedFacesExample.Points
+public import ProjectiveFaces.ExposedFacesExample.Lattice
+public import ProjectiveFaces.ExposedFacesExample.Checks

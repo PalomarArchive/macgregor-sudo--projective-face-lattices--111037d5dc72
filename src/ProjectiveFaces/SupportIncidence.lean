@@ -1,0 +1,9 @@
+module
+
+public import ProjectiveFaces.SupportIncidence.Basic
+public import ProjectiveFaces.SupportIncidence.Forward
+public import ProjectiveFaces.SupportIncidence.PyramidCase
+public import ProjectiveFaces.SupportIncidence.Model
+public import ProjectiveFaces.SupportIncidence.Main
+public import ProjectiveFaces.SupportIncidence.Checks
+public import ProjectiveFaces.SupportIncidence.Triangle

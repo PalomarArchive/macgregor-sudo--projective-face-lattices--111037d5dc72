@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: >-
+  Cite this software as below. The paper On Hurwitz's theorem and the faces of a convex body is
+  Hexagon 2612.02236 (https://hexagonmath.org/abs/2612.02236v1). Its PDF and TeX source accompany the release at
+  https://github.com/macgregor-sudo/projective-face-lattices/releases/tag/v1.0.0.
+title: On Hurwitz's theorem and the faces of a convex body — Lean 4 formalization
+type: software
+authors:
+  - family-names: MacGregor
+    given-names: Robert R.
+    orcid: https://orcid.org/0009-0003-1734-8054
+license: Apache-2.0
+repository-code: https://github.com/macgregor-sudo/projective-face-lattices
+version: 1.0.0

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveFaces.PerturbedVeronese.Surface
+public import ProjectiveFaces.PerturbedVeronese.Cone
+public import ProjectiveFaces.PerturbedVeronese.Poly
+public import ProjectiveFaces.PerturbedVeronese.Charts
+public import ProjectiveFaces.PerturbedVeronese.Third
+public import ProjectiveFaces.PerturbedVeronese.Points
+public import ProjectiveFaces.PerturbedVeronese.Support
+public import ProjectiveFaces.PerturbedVeronese.Deriv
+public import ProjectiveFaces.PerturbedVeronese.Model
+public import ProjectiveFaces.PerturbedVeronese.Main
+public import ProjectiveFaces.PerturbedVeronese.Checks

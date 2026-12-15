@@ -1,0 +1,19 @@
+module
+
+public import ProjectiveFaces.OrderFourExample.Basic
+public import ProjectiveFaces.OrderFourExample.Family
+public import ProjectiveFaces.OrderFourExample.Compact
+public import ProjectiveFaces.OrderFourExample.Boundary
+public import ProjectiveFaces.OrderFourExample.Four
+public import ProjectiveFaces.OrderFourExample.Proper
+public import ProjectiveFaces.OrderFourExample.Main
+public import ProjectiveFaces.OrderFourExample.Checks
+public import ProjectiveFaces.OrderFourExample.Transfer
+public import ProjectiveFaces.OrderFourExample.Model
+public import ProjectiveFaces.OrderFourExample.Bridge
+public import ProjectiveFaces.OrderFourExample.Coords
+public import ProjectiveFaces.OrderFourExample.OrderFour
+public import ProjectiveFaces.OrderFourExample.Projective
+public import ProjectiveFaces.OrderFourExample.StandardModel
+public import ProjectiveFaces.OrderFourExample.AffineCopyChecks
+public import ProjectiveFaces.OrderFourExample.RankForm

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveFaces.PointwiseExamples.Tools
+public import ProjectiveFaces.PointwiseExamples.Calculus
+public import ProjectiveFaces.PointwiseExamples.Pencils
+public import ProjectiveFaces.PointwiseExamples.Alpha
+public import ProjectiveFaces.PointwiseExamples.SphereChart
+public import ProjectiveFaces.PointwiseExamples.Sphere
+public import ProjectiveFaces.PointwiseExamples.QuarticLift
+public import ProjectiveFaces.PointwiseExamples.QuarticMove
+public import ProjectiveFaces.PointwiseExamples.Quartic
+public import ProjectiveFaces.PointwiseExamples.NullityChart
+public import ProjectiveFaces.PointwiseExamples.Nullity
+public import ProjectiveFaces.PointwiseExamples.NullityPSD
+public import ProjectiveFaces.PointwiseExamples.Checks
